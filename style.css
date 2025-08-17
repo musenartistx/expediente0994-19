@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    overflow: hidden; /* Oculta barras de desplazamiento si las imágenes salen de la vista */
+    background-color: #000000; /* Color de fondo del lienzo */
+}
+
+#collage-container {
+    position: relative; /* Permite posicionar las imágenes absolutamente dentro de él */
+    width: 100vw; /* 100% del ancho del viewport */
+    height: 100vh; /* 100% del alto del viewport */
+}
+
+.collage-image {
+    position: absolute; /* Posicionamiento libre dentro del contenedor */
+    opacity: 0; /* Inicialmente invisibles */
+    /* ¡Esta línea se ha eliminado! --> transition: opacity 1s ease-in-out; */
+    /* Puedes añadir un max-width o max-height si tus imágenes son muy grandes */
+    /* max-width: 30%; */
+    /* height: auto; */
+}
